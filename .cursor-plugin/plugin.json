@@ -1,0 +1,27 @@
+{
+  "name": "mainthing",
+  "displayName": "main thing",
+  "version": "0.1.0",
+  "description": "Read-only patterns, content tests, and weekly performance from your main thing workspace.",
+  "author": {
+    "name": "Main Thing Inc.",
+    "email": "priya@mainthing.social",
+    "url": "https://mainthing.social"
+  },
+  "homepage": "https://mainthing.social",
+  "repository": "https://github.com/Main-Thing-Social/cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "keywords": [
+    "main thing",
+    "mainthing",
+    "social",
+    "tiktok",
+    "patterns",
+    "analytics",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": ["mainthing", "mcp", "analytics"],
+  "mcpServers": "./mcp.json"
+}
