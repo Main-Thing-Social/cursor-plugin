@@ -2,7 +2,7 @@
 
 Cursor / Open Plugins bundle for the [main thing](https://mainthing.social) MCP ([`Main-Thing-Social/mcp`](https://github.com/Main-Thing-Social/mcp)).
 
-Same layout as [supabase-community/cursor-plugin](https://github.com/supabase-community/cursor-plugin): plugin metadata here, hosted MCP at `https://mcp.mainthing.social/mcp`.
+Same layout as [supabase-community/cursor-plugin](https://github.com/supabase-community/cursor-plugin): plugin metadata here, hosted MCP at `https://mainthing-backend.onrender.com/mcp`.
 
 ## Install in Cursor
 
