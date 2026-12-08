@@ -10,7 +10,7 @@ Same layout as [supabase-community/cursor-plugin](https://github.com/supabase-co
 2. Enable **main thing** and its MCP connector.
 3. In chat, call **`get_access`** once to approve the connection in your browser.
 
-**Not live yet:** the plugin points at `https://mcp.mainthing.social/mcp`. Until that host is deployed, MCP will show an error — use local **stdio** from private `mainthing-mcp` + `~/.cursor/mcp.json` for development.
+**Not live yet:** the plugin points at `https://mainthing-backend.onrender.com/mcp` (no extra domain). Until that route is deployed, MCP will error — use local **stdio** from private `mainthing-mcp` + `~/.cursor/mcp.json`.
 
 ## MCP config
 
