@@ -1,26 +1,58 @@
-# main thing — Cursor plugin
+# main thing in Cursor
 
-Cursor / Open Plugins bundle for the [main thing](https://mainthing.social) MCP ([`Main-Thing-Social/mcp`](https://github.com/Main-Thing-Social/mcp)).
+Use Cursor to ask questions about your main thing workspace, including patterns, tests, and performance.
 
-Same layout as [supabase-community/cursor-plugin](https://github.com/supabase-community/cursor-plugin): plugin metadata here, hosted MCP at `https://mcp.mainthing.social/mcp`.
+Before you can use this, you need a [main thing account](https://mainthing.social/).
 
-## Install in Cursor
+## Set up
 
-1. **Settings → Plugins → Install local plugin** — clone this repo or pick `~/Desktop/cursor-plugin`.
-2. Enable **main thing** and its MCP connector.
-3. In chat, call **`get_access`** once to approve the connection in your browser.
+### 1. Get the plugin folder
 
-**Not live yet:** the plugin points at `https://mainthing-backend.onrender.com/mcp` (no extra domain). Until that route is deployed, MCP will error — use local **stdio** from private `mainthing-mcp` + `~/.cursor/mcp.json`.
+1. Open the [main thing Cursor plugin repository](https://github.com/Main-Thing-Social/cursor-plugin).
+2. Click the green **Code** button → **Download ZIP** (last option). Save this in a location you can access later like **Downloads** or **Desktop**.
+3. Open Finder and go to where it was downloaded. Unzip the file (double click on it).
+4. Remember where you saved the `cursor-plugin` folder.
 
-## MCP config
+If you use Git, you can clone the repository instead:
 
-Root [`mcp.json`](./mcp.json) matches Supabase’s plugin repo; [`.cursor-plugin/mcp.json`](./.cursor-plugin/mcp.json) is referenced from `plugin.json` for Open Plugins.
+    git clone https://github.com/Main-Thing-Social/cursor-plugin.git
 
-## What is not in this repo
+### 2. Add it to Cursor
 
-- MCP server code, TikTok/API logic, or backend (private).
-- Registry `server.json` — lives in [`Main-Thing-Social/mcp`](https://github.com/Main-Thing-Social/mcp).
+1. Open **Cursor → Settings → Plugins**.
+2. Select **Install local plugin**.
+3. Choose the `cursor-plugin` folder you unzipped.
 
-## Marketplace
+### 3. Restart Cursor
 
-List this repository at [cursor.com/marketplace/publish](https://cursor.com/marketplace/publish).
+Fully quit Cursor and open it again. On a Mac, select **Cursor → Quit Cursor**.
+
+### 4. Check the connection
+
+In Cursor settings, open **MCP** (sometimes under **Features**). Look for **main thing** and check that theres a green circle and all 12 tools are enabled.
+
+### 5. Connect your accounts
+
+1. Open Chat in Cursor and type: `run get_access`.
+2. Cursor will prompt you to open main thing in your browser. Allow this.
+3. In your browser, select **Allow connection**.
+4. Return to Cursor. If it still asks for access, run `get_access` again.
+
+Cursor can now use your workspace data to answer questions.
+
+## Try it
+
+Ask Cursor in plain language:
+
+- `tell me about my account` to see your account and workspace.
+- `what's performing well?` to see what is working in your content.
+Ask anything you want to know about your account and strategy going forward.
+
+## If it will not connect
+
+In Cursor’s MCP settings, add the server manually:
+
+- **Name:** `main thing`
+- **URL:** `https://mainthing-backend.onrender.com/mcp`
+
+Restart Cursor, then repeat step 5 to connect your account.
