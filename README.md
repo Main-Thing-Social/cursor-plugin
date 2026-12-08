@@ -6,9 +6,11 @@ Same layout as [supabase-community/cursor-plugin](https://github.com/supabase-co
 
 ## Install in Cursor
 
-1. **Settings → Plugins → Install local plugin** — choose this repo, or install from the marketplace when listed.
+1. **Settings → Plugins → Install local plugin** — clone this repo or pick `~/Desktop/cursor-plugin`.
 2. Enable **main thing** and its MCP connector.
 3. In chat, call **`get_access`** once to approve the connection in your browser.
+
+**Not live yet:** the plugin points at `https://mcp.mainthing.social/mcp`. Until that host is deployed, MCP will show an error — use local **stdio** from private `mainthing-mcp` + `~/.cursor/mcp.json` for development.
 
 ## MCP config
 
